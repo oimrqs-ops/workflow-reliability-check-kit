@@ -1,0 +1,7 @@
+run_id,workflow,trigger,status,attempt,duration_ms,idempotency_key,error_code
+run-001,lead-sync,webhook,success,1,820,lead-001,
+run-002,lead-sync,webhook,failed,1,1120,lead-002,TIMEOUT
+run-003,lead-sync,webhook,retried,2,1830,lead-002,
+run-004,crm-upsert,schedule,success,1,6400,crm-144,
+run-005,crm-upsert,,failed,1,720,crm-145,
+run-006,crm-upsert,manual,stalled,1,300,crm-146,
