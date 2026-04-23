@@ -69,3 +69,11 @@ This is for workflow data the client owns or is authorized to review. It is not
 a live monitor, credential harvester, queue manipulator, stress tool, or
 incident simulator. Do not commit private payloads, tokens, webhook secrets,
 customer records, or internal logs into this repo.
+
+## OIMRQS Ops Context
+
+This repo is part of the OIMRQS Ops public proof shelf: focused programming and technical-ops work across web, internal tools, automations, data cleanup, dashboards, APIs, webhooks, QA and handoff.
+
+- Site: https://oimrqs-ops.x9kqz.uk/
+- Portfolio: https://oimrqs-ops.x9kqz.uk/portfolio/
+- Proof library: https://oimrqs-ops.x9kqz.uk/proof/
