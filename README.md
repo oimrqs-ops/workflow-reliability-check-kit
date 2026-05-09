@@ -1,14 +1,21 @@
 # Workflow Reliability Check Kit
 
-Small dependency-free Python kit for first-pass workflow reliability reviews.
+Public proof kit for turning flaky automation history into an evidence-backed reliability report before anyone rebuilds the workflow.
 
-It is built for a focused 1-day delivery slice:
+It demonstrates a practical paid diagnostic pattern:
 
 - read a CSV export of workflow runs, webhook deliveries, CRM sync attempts, or no-code scenario history;
 - validate basic run integrity before anyone starts guessing at the cause;
 - flag missing IDs, blank triggers, invalid statuses, failed rows without error codes, bad retry metadata, duplicate idempotency keys, and slow runs;
 - write a Markdown summary plus machine-readable JSON output;
 - leave a short handoff so the next operator can keep the scope tight.
+
+## Buyer Confidence Checks
+
+- Turns "sometimes it breaks" into counts: failed runs, duplicates, retry gaps, slow runs, missing IDs, and missing error codes.
+- Produces rerunnable evidence: Markdown report, JSON summary, sample export, tests, and handoff notes.
+- Fits n8n, Make, Zapier, webhook, CRM sync, and no-code workflow rescue where the buyer needs diagnosis before rebuild.
+- Keeps the boundary clean: no live queue manipulation, stress tests, secrets, private payloads, credentialed access, or fake incident claims.
 
 ## Why this exists
 
@@ -75,5 +82,6 @@ customer records, or internal logs into this repo.
 This repo is part of the OIMRQS Ops public proof shelf: focused programming and technical-ops work across web, internal tools, automations, data cleanup, dashboards, APIs, webhooks, QA and handoff.
 
 - Site: https://oimrqs-ops.x9kqz.uk/
+- Examples: https://oimrqs-ops.x9kqz.uk/examples/
 - Portfolio: https://oimrqs-ops.x9kqz.uk/portfolio/
 - Proof library: https://oimrqs-ops.x9kqz.uk/proof/
